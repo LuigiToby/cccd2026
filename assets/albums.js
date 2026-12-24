@@ -6,8 +6,8 @@
   const status = document.getElementById('album-status');
   const more = document.getElementById('album-more');
   const pageSize = 12;
-  const highlights = [66, 19, 116, 1, 77, 118, 124, 126, 89, 132, 64, 92];
-  const team = [66, 116, 68, 72, 77, 78, 84, 118, 119, 123, 124, 125, 126, 87, 89, 91, 52, 132, 64, 92];
+  const highlights = [66, 19, 116, 1, 77, 124, 89, 135, 137, 132, 64, 92];
+  const team = [66, 116, 68, 72, 77, 78, 84, 118, 119, 123, 124, 125, 126, 87, 89, 91, 137, 52, 132, 64, 92];
   let origin;
   let observer;
 
@@ -71,6 +71,7 @@
       ['Competition', all.filter(photo => between(photo, 32, 86) || between(photo, 112, 124))],
       ['Launch day', all.filter(photo => photo.id === 3 || between(photo, 38, 40) ||
         between(photo, 48, 64) || between(photo, 87, 93) || photo.id >= 125)],
+      ['Castor recovery', all.filter(photo => between(photo, 134, 137))],
       ['All photos', all],
     ];
     let displayed = 0;
