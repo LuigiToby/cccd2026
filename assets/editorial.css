@@ -29,7 +29,7 @@
   font-size: clamp(1rem, 1.8vw, 1.18rem);
   line-height: 1.55;
 }
-.cover-plates, .flight-plates { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); gap: .65rem; }
+.cover-plates { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); gap: .65rem; }
 .cccd .photo-plate {
   display: flex;
   flex-direction: column;
@@ -46,19 +46,18 @@
   text-decoration: none;
 }
 .photo-plate a { overflow: hidden; background: var(--bg); }
-.cccd .photo-plate img { display: block; width: 100%; border: 0; }
+.cccd .photo-plate img { display: block; width: 100%; height: auto; border: 0; }
 .cccd .photo-plate figcaption {
   margin: 0;
   padding: .54rem .25rem .23rem;
   font: var(--t-11)/1.5 var(--mono);
   color: var(--text-muted);
 }
-.cccd .cover-plates img, .cccd .flight-plates img {
+.cccd .cover-plates img {
   height: clamp(14rem, 38vw, 31rem);
   object-fit: cover;
 }
 .cover-portrait img { object-position: 50% 39%; }
-.flight-launch img { object-position: 85% center; }
 .photo-plate.diagram a { background: #fff; }
 .photo-plate img, .album-card img { transition: transform 180ms var(--ease); }
 .photo-plate a:hover img, .album-card:hover img { transform: scale(1.018); }
@@ -82,8 +81,17 @@
   line-height: .99;
   letter-spacing: -.07em;
 }
-.mission > p, .return-copy, .references > p { max-width: 76ch; }
-.mission > p, .return-copy { font-size: clamp(1.02rem, 1.6vw, 1.17rem); }
+.mission > p, .chapter-intro, .return-copy, .references > p { max-width: 76ch; }
+.mission > p, .chapter-intro, .return-copy { font-size: clamp(1.02rem, 1.6vw, 1.17rem); }
+.photo-spread {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: .65rem;
+  margin-block-start: clamp(1rem, 2.8vw, 1.9rem);
+}
+.photo-spread.lead-wide { grid-template-columns: minmax(0, 2.45fr) minmax(0, 1fr); }
+.photo-spread.workshop-details { margin-block-start: 0; }
 .vehicle-notes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -119,6 +127,36 @@
 .cccd .story-copy p:last-child { margin-bottom: 0; }
 .story-plates img { max-height: 24rem; object-fit: contain; }
 
+.launch-angles {
+  display: grid;
+  grid-template-columns: minmax(0, 3.16fr) minmax(0, 1fr);
+  align-items: start;
+  gap: .65rem;
+  margin-block-start: 1.2rem;
+}
+.launch-angles video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #161616;
+  object-fit: contain;
+}
+.launch-wide video { aspect-ratio: 16 / 9; }
+.launch-portrait video { aspect-ratio: 9 / 16; }
+.cccd .video-plate figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .15rem .65rem;
+}
+.cccd .video-plate figcaption a {
+  display: inline;
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
 .result-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -131,6 +169,7 @@
 .return-story { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .75fr); gap: clamp(1.1rem, 4vw, 3.1rem); align-items: center; }
 .cccd .return-photo { justify-self: center; width: min(100%, 20rem); }
 .return-photo a img { max-height: 30rem; object-fit: contain; }
+.cccd .closing-photo { margin-block-start: .65rem; }
 
 .album-controls { display: flex; flex-wrap: wrap; gap: .42rem; margin-block: .5rem 1.05rem; }
 .album-controls button, #album-more {
@@ -162,9 +201,13 @@
 @media (max-width: 680px) {
   .cover-intro, .story-pair, .story-pair.reverse, .return-story { grid-template-columns: minmax(0, 1fr); }
   .story-pair.reverse .story-plates { order: 0; }
-  .cover-plates, .flight-plates { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); gap: .36rem; }
+  .cover-plates { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); gap: .36rem; }
   .cover-intro h2 { font-size: clamp(2.5rem, 10.9vw, 5rem); }
-  .cccd .cover-plates img, .cccd .flight-plates img { height: clamp(10rem, 40vw, 17rem); }
+  .cccd .cover-plates img { height: clamp(10rem, 40vw, 17rem); }
+  .photo-spread.lead-wide { grid-template-columns: minmax(0, 1fr); }
+  .photo-spread.lead-wide > :last-child { width: min(100%, 21rem); justify-self: center; }
+  .launch-angles { grid-template-columns: minmax(0, 1fr); }
+  .launch-portrait { width: min(100%, 17rem); justify-self: center; }
   .album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .42rem; }
   .result-strip dt { font-size: .64rem; }
 }

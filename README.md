@@ -8,4 +8,4 @@ The site is structured like the [CCCD 2025 project page](https://luisarodrigueza
 
 GitHub Pages uses the GitHub Actions source. The Pages workflow stages the article, its metadata, and its selected assets from `main`. The portfolio catalog and its generated redirects point to [luisarodrigueza.com/cccd2026/](https://luisarodrigueza.com/cccd2026/).
 
-Figure captions name the vehicle, review stage, and original figure. The reviews and results presentation are credited in the article. The repository contains only the article and selected web-sized images.
+Figure captions name the vehicle, review stage, and original figure. The reviews and results presentation are credited in the article. The repository includes selected photographs, review figures, and two launch excerpts with captions.

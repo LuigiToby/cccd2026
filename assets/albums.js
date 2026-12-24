@@ -6,7 +6,8 @@
   const status = document.getElementById('album-status');
   const more = document.getElementById('album-more');
   const pageSize = 12;
-  const highlights = [19, 1, 2, 3, 103, 34, 14, 62, 129, 130, 132, 133];
+  const highlights = [66, 19, 116, 1, 77, 118, 124, 126, 89, 132, 64, 92];
+  const team = [66, 116, 68, 72, 77, 78, 84, 118, 119, 123, 124, 125, 126, 87, 89, 91, 52, 132, 64, 92];
   let origin;
   let observer;
 
@@ -64,6 +65,7 @@
     const between = (photo, start, end) => start <= photo.id && photo.id <= end;
     const albums = [
       ['Highlights', highlights.map(id => photoById.get(id)).filter(Boolean)],
+      ['The team', team.map(id => photoById.get(id)).filter(Boolean)],
       ['Vehicles', all.filter(photo => photo.id <= 2 || between(photo, 19, 31) || between(photo, 94, 111))],
       ['Design & testing', all.filter(photo => between(photo, 4, 18))],
       ['Competition', all.filter(photo => between(photo, 32, 86) || between(photo, 112, 124))],
