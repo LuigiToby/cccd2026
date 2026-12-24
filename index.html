@@ -9,6 +9,7 @@
   <link rel="icon" href="https://luisarodrigueza.com/assets/profile.jpg" type="image/jpeg" />
   <link rel="stylesheet" href="https://luisarodrigueza.com/style.css" />
   <link rel="stylesheet" href="https://luisarodrigueza.com/projects/project.css" />
+  <link rel="stylesheet" href="assets/editorial.css" />
   <script src="https://luisarodrigueza.com/language.js" defer></script>
 </head>
 <body>
@@ -26,19 +27,33 @@
     </div>
   </header>
 
-  <main class="page-content">
+  <main class="page-content cccd">
     <a href="https://luisarodrigueza.com/projects/" class="page-back" data-projects-back>← Projects</a>
     <div id="project-header" class="article-header"></div>
     <hr class="rule" />
 
-    <div class="article-body">
-      <h2 id="gallery">Gallery</h2>
-      <div id="project-gallery"></div>
-      <p>Browse Anto’s competition photos (Img. 41), Luis’s sets from November 4 (Img. 65),
-      November 6 (Img. 73), and November 8 (Img. 87), or Miguel’s competition photos (Img. 94).
-      The launch-day set (Img. 129) includes the range, the two rockets on the field, and the awards stage.</p>
+    <section class="campaign-cover" aria-labelledby="campaign-title">
+      <div class="cover-intro">
+        <h2 id="campaign-title">Castor <span>&amp;</span> Pollux</h2>
+        <p>Two student-built rockets, from the Uniandes workshop to the launch range.</p>
+      </div>
+      <div class="cover-plates">
+        <figure class="photo-plate cover-wide"><a href="assets/hero.webp" data-photo="19"><img src="assets/hero.webp" width="1800" height="1200" alt="The underside of Pollux against a deep blue sky above campus" fetchpriority="high" decoding="async" /></a><figcaption>Pollux above the Uniandes campus</figcaption></figure>
+        <figure class="photo-plate cover-portrait"><a href="assets/castor.webp" data-photo="1"><img src="assets/castor.webp" width="967" height="1450" alt="The yellow nose and blue airframe of Castor against a black background" loading="lazy" decoding="async" /></a><figcaption>Castor’s blue and yellow livery</figcaption></figure>
+      </div>
+    </section>
 
-      <h2 id="overview">Overview</h2>
+    <nav class="chapter-nav" aria-label="On this page">
+      <a href="#overview">Vehicles</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#results">Flight &amp; recovery</a>
+      <a href="#gallery">Photo archive</a>
+      <a href="#references">Sources</a>
+    </nav>
+
+    <div class="article-body">
+      <section class="chapter mission" aria-labelledby="overview">
+      <h2 id="overview">The Gemini twins</h2>
       <p>
         Castor and Pollux were built by two SpaceTech Rocketry teams at Universidad de los Andes for the
         fourth Concurso Colombiano de Cohetería Deportiva, held November 6–8, 2026. The names come from
@@ -47,20 +62,36 @@
         manufacturing and simulation work and gave both new vehicles a recovery system to validate on
         the ground and in flight.
       </p>
-      <ul>
-        <li><strong>Castor (Team 302).</strong> Fiberglass airframe, 1.68 kg reported mass, and a 650 m target apogee. The CanSat sent live sensor readings and video.</li>
-        <li><strong>Pollux (Team 303).</strong> Carbon-fiber airframe, 1.20 kg reported mass, and a 400 m target apogee. Its CanSat investigated roll about the longitudinal axis.</li>
-      </ul>
+      <div class="vehicle-notes">
+        <article>
+          <h3>Castor</h3>
+          <p class="plate-label">Team 302 · Fiberglass</p>
+          <p>A stepped airframe and a CanSat that sent live sensor readings and video.</p>
+          <dl><div><dt>Target apogee</dt><dd>650 m</dd></div><div><dt>Reported mass</dt><dd>1.68 kg</dd></div></dl>
+        </article>
+        <article>
+          <h3>Pollux</h3>
+          <p class="plate-label">Team 303 · Carbon fiber</p>
+          <p>A carbon-fiber vehicle with a CanSat experiment to study roll in flight.</p>
+          <dl><div><dt>Target apogee</dt><dd>400 m</dd></div><div><dt>Reported mass</dt><dd>1.20 kg</dd></div></dl>
+        </article>
+      </div>
 
-      <h2 id="objectives">Objectives</h2>
+      <details class="objectives" id="objectives">
+      <summary>Mission objectives</summary>
       <ul>
         <li>Develop a composite vehicle for each altitude target and compare predicted performance across multiple aerodynamic models.</li>
         <li>Integrate a CanSat in each airframe and check its mechanical and electronic behavior on the ground.</li>
         <li>Test recovery before flight, estimate landing dispersion, and retrieve both vehicles for inspection.</li>
       </ul>
+      </details>
+      </section>
 
+      <section class="chapter engineering" aria-labelledby="engineering">
       <h2 id="engineering">Engineering</h2>
 
+      <section class="story-pair">
+      <div class="story-copy">
       <h3>Vehicle Design</h3>
       <p>
         Castor’s Preliminary Design Review (PDR) compared straight and stepped fuselages (Img. 4) [1].
@@ -78,6 +109,15 @@
         mattered because mass was already one of the stronger influences on the predicted apogee [4].
       </p>
 
+      </div>
+      <div class="story-plates">
+        <figure class="photo-plate diagram"><a href="assets/castor-cdr-model.webp" data-photo="8"><img src="assets/castor-cdr-model.webp" width="1700" height="505" alt="Side view of Castor’s stepped fuselage in OpenRocket" loading="lazy" decoding="async" /></a><figcaption>Castor’s reviewed configuration · CDR Fig. 17</figcaption></figure>
+        <figure class="photo-plate"><a href="assets/castor-cdr-fit.webp" data-photo="14"><img src="assets/castor-cdr-fit.webp" width="1700" height="957" alt="Three printed transition samples on the workbench" loading="lazy" decoding="async" /></a><figcaption>Printed transition trials · Castor CDR Ill. 41</figcaption></figure>
+      </div>
+      </section>
+
+      <section class="story-pair reverse">
+      <div class="story-copy">
       <h3>Flight Simulation</h3>
       <p>
         The Pollux PDR put the center of the estimated apogee near 355 m with OpenRocket inputs and
@@ -94,6 +134,14 @@
         Surface wind strongly influenced how far the vehicles were expected to drift under parachute [2][4].
       </p>
 
+      </div>
+      <div class="story-plates">
+        <figure class="photo-plate diagram"><a href="assets/pollux-cdr-apogee.webp" data-photo="10"><img src="assets/pollux-cdr-apogee.webp" width="864" height="480" alt="Histogram of Pollux’s combined preflight apogee estimates" loading="lazy" decoding="async" /></a><figcaption>Pollux’s Monte Carlo apogee distribution · CDR Ill. 2</figcaption></figure>
+      </div>
+      </section>
+
+      <section class="story-pair">
+      <div class="story-copy">
       <h3>Aerodynamics &amp; Wind-Tunnel Testing</h3>
       <p>
         Pollux’s PDR used computational fluid dynamics to visualize the flow around the nose, fins,
@@ -104,6 +152,14 @@
         to check the models and identify changes in how the parts fit together [2][4].
       </p>
 
+      </div>
+      <div class="story-plates">
+        <figure class="photo-plate"><a href="assets/castor-cdr-wind-tunnel.webp" data-photo="11"><img src="assets/castor-cdr-wind-tunnel.webp" width="589" height="336" alt="Castor supported in the wind-tunnel test setup" loading="lazy" decoding="async" /></a><figcaption>Castor in the wind tunnel · CDR Ill. 60</figcaption></figure>
+      </div>
+      </section>
+
+      <section class="story-pair reverse">
+      <div class="story-copy">
       <h3>Structures &amp; Manufacturing</h3>
       <p>
         Castor’s two fiberglass sections were laminated over aluminum tooling, cured in the extraction
@@ -119,6 +175,14 @@
         appearance came from work done before painting and decals.
       </p>
 
+      </div>
+      <div class="story-plates">
+        <figure class="photo-plate"><a href="assets/pollux-cdr-finish.webp" data-photo="15"><img src="assets/pollux-cdr-finish.webp" width="891" height="670" alt="Reflections on a carbon-fiber sample and finished tube" loading="lazy" decoding="async" /></a><figcaption>Pollux’s mirror-finish trial · CDR Ill. 38</figcaption></figure>
+      </div>
+      </section>
+
+      <section class="story-pair">
+      <div class="story-copy">
       <h3>Recovery System</h3>
       <p>
         Both teams compared parachute geometries and used circular canopies, which were easier to pack
@@ -128,6 +192,14 @@
         the competition [2][4].
       </p>
 
+      </div>
+      <div class="story-plates">
+        <figure class="photo-plate"><a href="assets/castor-cdr-recovery.webp" data-photo="16"><img src="assets/castor-cdr-recovery.webp" width="1294" height="566" alt="Two frames from a ground test showing the canopy opening" loading="lazy" decoding="async" /></a><figcaption>Ground deployment test · Castor CDR Ill. 61</figcaption></figure>
+      </div>
+      </section>
+
+      <section class="story-pair reverse">
+      <div class="story-copy">
       <h3>CanSat &amp; Avionics</h3>
       <p>
         Castor used its CanSat to transmit live telemetry and onboard video. Its review documented
@@ -142,7 +214,26 @@
         active roll-control test on Pollux without quantifying its performance in flight [3][4][5].
       </p>
 
-      <h2 id="results">Results</h2>
+      </div>
+      <div class="story-plates">
+        <figure class="photo-plate"><a href="assets/pollux-cdr-roll-bench.webp" data-photo="18"><img src="assets/pollux-cdr-roll-bench.webp" width="1326" height="526" alt="Three views of the prototype reaction wheel and sensor wiring" loading="lazy" decoding="async" /></a><figcaption>Pollux’s reaction-wheel bench rig · CDR Ill. 54</figcaption></figure>
+      </div>
+      </section>
+      </section>
+
+      <section class="chapter results" aria-labelledby="results">
+      <h2 id="results">Flight &amp; recovery</h2>
+      <div class="flight-plates">
+        <figure class="photo-plate flight-range"><a href="assets/competition-l08-032.webp" data-photo="129"><img src="assets/plates/competition-l08-032.webp" width="1700" height="957" alt="The competition launch field below a line of cloudy hills" loading="lazy" decoding="async" /></a><figcaption>The CCCD 2026 launch range</figcaption></figure>
+        <figure class="photo-plate flight-launch"><a href="assets/launch.webp" data-photo="3"><img src="assets/launch.webp" width="1488" height="1296" alt="A rocket rises on a plume beside the ALAS flag" loading="lazy" decoding="async" /></a><figcaption>Liftoff · CCCD 2026 results presentation</figcaption></figure>
+      </div>
+      <dl class="result-strip" aria-label="Competition results">
+        <div><dt>Castor’s measured apogee</dt><dd>572.7 m</dd></div>
+        <div><dt>Castor · CanSat category</dt><dd>2nd place</dd></div>
+        <div><dt>Vehicles recovered undamaged</dt><dd>2 / 2</dd></div>
+      </dl>
+      <div class="return-story">
+      <div class="return-copy">
       <p>
         Castor reached a measured apogee of <strong>572.7 m</strong> and placed <strong>second
         in the CanSat category</strong>. The team reported live telemetry and video from Castor,
@@ -156,10 +247,30 @@
         The flight results and the returned airframes gave the next team a way to check those
         expectations.
       </p>
+      </div>
 
+      <figure class="photo-plate return-photo"><a href="assets/competition-a-196.webp" data-photo="132"><img src="assets/plates/competition-a-196.webp" width="956" height="1700" alt="Two teammates hold Castor and Pollux in the afternoon sun" loading="lazy" decoding="async" /></a><figcaption>Both rockets back on the field</figcaption></figure>
+      </div>
+      </section>
+
+      <section class="chapter archive" aria-labelledby="gallery">
+        <h2 id="gallery">Photo archive</h2>
+        <div id="album-browser" hidden>
+          <div class="album-controls" role="group" aria-label="Filter photo archive"></div>
+          <div id="album-grid" class="album-grid"></div>
+          <div class="album-footer">
+            <p id="album-status" aria-live="polite"></p>
+            <button id="album-more" type="button" hidden>Load more photos</button>
+          </div>
+        </div>
+        <div id="project-gallery"></div>
+      </section>
+
+      <section class="chapter references" aria-labelledby="references">
       <h2 id="references">References</h2>
       <ol id="project-references" class="ref-list"></ol>
       <p>Competition and campus photography from the SpaceTech campaign archive.</p>
+      </section>
     </div>
   </main>
 
@@ -170,5 +281,6 @@
   </footer>
 </div>
 <script src="https://luisarodrigueza.com/projects/project.js"></script>
+<script src="assets/albums.js" defer></script>
 </body>
 </html>
