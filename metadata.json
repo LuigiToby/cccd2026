@@ -1,0 +1,237 @@
+{
+  "title": "Concurso Colombiano de Cohetería Deportiva 2026",
+  "description": "Castor and Pollux, the two SpaceTech Rocketry vehicles developed at Universidad de los Andes for CCCD 2026.",
+  "type": "Competition",
+  "domain": "Aerospace Engineering / High-Power Rocketry",
+  "organization": "Universidad de los Andes · SpaceTech Rocketry",
+  "period": "2026",
+  "role": "Director, SpaceTech Rocketry",
+  "status": "Completed",
+  "gallery": {
+    "previewCount": 10,
+    "items": [
+      {
+        "id": 1,
+        "file": "assets/castor.webp",
+        "caption": "The blue and yellow Castor livery."
+      },
+      {
+        "id": 2,
+        "file": "assets/pollux.webp",
+        "caption": "Pollux standing above the campus skyline."
+      },
+      {
+        "id": 3,
+        "file": "assets/launch.webp",
+        "caption": "Liftoff at CCCD 2026, from the SpaceTech results presentation."
+      },
+      {
+        "id": 4,
+        "file": "assets/castor-pdr-concepts.webp",
+        "caption": "Castor PDR, Fig. 4. Constant-diameter and stepped fuselage concepts."
+      },
+      {
+        "id": 5,
+        "file": "assets/pollux-pdr-v2.webp",
+        "caption": "Pollux PDR, Fig. 5. Preliminary V2 model and component layout."
+      },
+      {
+        "id": 6,
+        "file": "assets/pollux-pdr-apogee.webp",
+        "caption": "Pollux PDR, Fig. 15. Apogee distributions for the two preliminary models."
+      },
+      {
+        "id": 7,
+        "file": "assets/pollux-pdr-cfd.webp",
+        "caption": "Pollux PDR, Fig. 21. CFD velocity field around the vehicle."
+      },
+      {
+        "id": 8,
+        "file": "assets/castor-cdr-model.webp",
+        "caption": "Castor CDR, Fig. 17. OpenRocket representation of the reviewed configuration."
+      },
+      {
+        "id": 9,
+        "file": "assets/castor-cdr-apogee.webp",
+        "caption": "Castor CDR, Ill. 9. Apogee distributions for four drag estimates."
+      },
+      {
+        "id": 10,
+        "file": "assets/pollux-cdr-apogee.webp",
+        "caption": "Pollux CDR, Ill. 2. The combined Monte Carlo apogee distribution."
+      },
+      {
+        "id": 11,
+        "file": "assets/castor-cdr-wind-tunnel.webp",
+        "caption": "Castor CDR, Ill. 60. Wind-tunnel support and the test setup."
+      },
+      {
+        "id": 12,
+        "file": "assets/pollux-cdr-fixture-flow.webp",
+        "caption": "Pollux CDR, Ill. 47. Simulated airflow around the wind-tunnel support."
+      },
+      {
+        "id": 13,
+        "file": "assets/castor-cdr-curing.webp",
+        "caption": "Castor CDR, Ill. 35. Laminated fiberglass tubes curing in the extraction booth."
+      },
+      {
+        "id": 14,
+        "file": "assets/castor-cdr-fit.webp",
+        "caption": "Castor CDR, Ill. 41. Trial transition pieces for checking the fit between tubes."
+      },
+      {
+        "id": 15,
+        "file": "assets/pollux-cdr-finish.webp",
+        "caption": "Pollux CDR, Ill. 38. Mirror-finish sample and the surface of the carbon-fiber tube."
+      },
+      {
+        "id": 16,
+        "file": "assets/castor-cdr-recovery.webp",
+        "caption": "Castor CDR, Ill. 61. A ground test sequence showing canopy deployment."
+      },
+      {
+        "id": 17,
+        "file": "assets/castor-cdr-cansat.webp",
+        "caption": "Castor CDR, Ill. 57. Two modeled vibration modes of the CanSat structure."
+      },
+      {
+        "id": 18,
+        "file": "assets/pollux-cdr-roll-bench.webp",
+        "caption": "Pollux CDR, Ill. 54. The reaction-wheel prototype on its one-axis bench rig."
+      },
+      {
+        "id": 19,
+        "file": "assets/hero.webp",
+        "caption": "Pollux from below, with the Uniandes campus at dusk."
+      },
+      {
+        "id": 20,
+        "file": "assets/dscf1756.webp",
+        "caption": "The black Pollux nose and its gold mission graphics."
+      },
+      {
+        "id": 21,
+        "file": "assets/dscf1761.webp",
+        "caption": "Pollux beneath the workshop’s overhead lights."
+      },
+      {
+        "id": 22,
+        "file": "assets/dscf1778.webp",
+        "caption": "Pollux’s nose against the campus brickwork."
+      },
+      {
+        "id": 23,
+        "file": "assets/pollux-fins.webp",
+        "caption": "The carbon weave and decals at the base of Pollux."
+      },
+      {
+        "id": 24,
+        "file": "assets/dscf1807.webp",
+        "caption": "Pollux silhouetted against a brick wall."
+      },
+      {
+        "id": 25,
+        "file": "assets/dscf1853.webp",
+        "caption": "Castor seen from above, looking toward its fins."
+      },
+      {
+        "id": 26,
+        "file": "assets/castor-detail.webp",
+        "caption": "Castor’s yellow nose above the name painted on the airframe."
+      },
+      {
+        "id": 27,
+        "file": "assets/img_6573.webp",
+        "caption": "Castor on the brick terrace."
+      },
+      {
+        "id": 28,
+        "file": "assets/img_6588.webp",
+        "caption": "A closer view of Castor’s graphics on the terrace."
+      },
+      {
+        "id": 29,
+        "file": "assets/img_6603.webp",
+        "caption": "Castor outside a Uniandes campus building."
+      },
+      {
+        "id": 30,
+        "file": "assets/img_6615.webp",
+        "caption": "Castor beside the yellow shop machinery."
+      },
+      {
+        "id": 31,
+        "file": "assets/castor-workshop.webp",
+        "caption": "Castor upright in the workshop aisle."
+      },
+      {
+        "id": 32,
+        "file": "assets/campus-team.webp",
+        "caption": "SpaceTech with the two rockets at Universidad de los Andes."
+      },
+      {
+        "id": 33,
+        "file": "assets/twins-outdoors.webp",
+        "caption": "Castor and Pollux side by side outdoors."
+      },
+      {
+        "id": 34,
+        "file": "assets/team-cccd.webp",
+        "caption": "The team with its rockets at the competition venue."
+      },
+      {
+        "id": 35,
+        "file": "assets/pollux-table.webp",
+        "caption": "The Pollux team at its competition table."
+      },
+      {
+        "id": 36,
+        "file": "assets/castor-table.webp",
+        "caption": "Castor standing beside the team’s competition display."
+      },
+      {
+        "id": 37,
+        "file": "assets/team-field.webp",
+        "caption": "A SpaceTech team member with Castor at the venue."
+      },
+      {
+        "id": 38,
+        "file": "assets/field-team.webp",
+        "caption": "Watching the range together on launch day."
+      },
+      {
+        "id": 39,
+        "file": "assets/launch-field.webp",
+        "caption": "The launch field from the viewing area."
+      },
+      {
+        "id": 40,
+        "file": "assets/competition-group.webp",
+        "caption": "Teams gathered on the field at the end of the weekend."
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": 1,
+      "citation": "SpaceTech Castor. Preliminary Design Review, team 302, CCCD 2026. Vehicle architecture and integration trade study."
+    },
+    {
+      "id": 2,
+      "citation": "SpaceTech Castor. Critical Design Review, team 302, CCCD 2026. Vehicle simulation, manufacturing, recovery, and CanSat verification."
+    },
+    {
+      "id": 3,
+      "citation": "SpaceTech Pollux. Preliminary Design Review, team 303, CCCD 2026. Configuration, flight simulation, CFD, and angular-sensing experiment."
+    },
+    {
+      "id": 4,
+      "citation": "SpaceTech Pollux. Critical Design Review, team 303, CCCD 2026. V4 simulation, carbon-fiber manufacturing, tunnel testing, and roll experiment."
+    },
+    {
+      "id": 5,
+      "citation": "SpaceTech Rocketry. Cohetería – Resultados CCCD 2026. Competition results and flight milestones, slides 3–5."
+    }
+  ]
+}

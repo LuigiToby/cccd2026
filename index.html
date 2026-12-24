@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Castor and Pollux, the two SpaceTech Rocketry vehicles developed at Universidad de los Andes for CCCD 2026." />
+  <title>Concurso Colombiano de Cohetería Deportiva 2026 — Luis Rodríguez</title>
+  <link rel="canonical" href="https://luisarodrigueza.com/cccd2026/" />
+  <link rel="icon" href="https://luisarodrigueza.com/assets/profile.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="https://luisarodrigueza.com/style.css" />
+  <link rel="stylesheet" href="https://luisarodrigueza.com/projects/project.css" />
+  <script src="https://luisarodrigueza.com/language.js" defer></script>
+</head>
+<body>
+<div class="site">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="https://luisarodrigueza.com/" class="header-name">main</a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="https://luisarodrigueza.com/projects/" class="nav-link active">projects</a>
+        <a href="https://luisarodrigueza.com/bookshelf/" class="nav-link">bookshelf</a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" id="mode-toggle" class="ctrl-btn" aria-label="Toggle theme">○</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <a href="https://luisarodrigueza.com/projects/" class="page-back" data-projects-back>← Projects</a>
+    <div id="project-header" class="article-header"></div>
+    <hr class="rule" />
+
+    <div class="article-body">
+      <h2 id="gallery">Gallery</h2>
+      <div id="project-gallery"></div>
+
+      <h2 id="overview">Overview</h2>
+      <p>
+        Castor and Pollux were built by two SpaceTech Rocketry teams at Universidad de los Andes for the
+        fourth Concurso Colombiano de Cohetería Deportiva, held November 6–8, 2026. The names come from
+        the twin stars of Gemini. After <a href="https://luisarodrigueza.com/projects/cccd2025/">P.A.T.A.C.O.N. 1</a>
+        flew in 2025 without a successful recovery, the 2026 teams carried forward its composite
+        manufacturing and simulation work and gave both new vehicles a recovery system to validate on
+        the ground and in flight.
+      </p>
+      <ul>
+        <li><strong>Castor (Team 302).</strong> Fiberglass airframe, 1.68 kg reported mass, and a 650 m target apogee. The CanSat sent live sensor readings and video.</li>
+        <li><strong>Pollux (Team 303).</strong> Carbon-fiber airframe, 1.20 kg reported mass, and a 400 m target apogee. Its CanSat investigated roll about the longitudinal axis.</li>
+      </ul>
+
+      <h2 id="objectives">Objectives</h2>
+      <ul>
+        <li>Develop a composite vehicle for each altitude target and compare predicted performance across multiple aerodynamic models.</li>
+        <li>Integrate a CanSat in each airframe and check its mechanical and electronic behavior on the ground.</li>
+        <li>Test recovery before flight, estimate landing dispersion, and retrieve both vehicles for inspection.</li>
+      </ul>
+
+      <h2 id="engineering">Engineering</h2>
+
+      <h3>Vehicle Design</h3>
+      <p>
+        Castor’s Preliminary Design Review (PDR) compared straight and stepped fuselages (Img. 4) [1].
+        The stepped body kept room for the CanSat and recovery system in front while using a narrower
+        aft section. That introduced an integration problem at the rail because the two surfaces sit at
+        different distances from the rocket centerline. The Critical Design Review (CDR) records the
+        progression from fixed and detachable guides to a separate fly-away prototype tested on the
+        bench. The review’s OpenRocket model and the shop’s physical fit prototypes show how the
+        transition developed in parallel (Img. 8, Img. 14) [2].
+      </p>
+      <p>
+        Pollux’s PDR shows the V2 layout and the trade around the nose and the placement of mass
+        (Img. 5) [3]. The V4 model recorded in the CDR updated the airframe geometry and corrected the
+        earlier simulation’s mass bookkeeping, which had counted the motor twice. That correction
+        mattered because mass was already one of the stronger influences on the predicted apogee [4].
+      </p>
+
+      <h3>Flight Simulation</h3>
+      <p>
+        The Pollux PDR put the center of the estimated apogee near 355 m with OpenRocket inputs and
+        about 380 m with RockSim inputs (Img. 6). At CDR, the teams ran 5,000 RocketPy cases per set for
+        each updated vehicle. They varied inputs such as wind, mass and aerodynamic drag to estimate
+        possible apogees and landing areas [2][4]. For Pollux V4, the combined simulation had a median of
+        398.7 m, with the middle 90% between 364 and 441 m (Img. 10). Those values are preflight estimates.
+      </p>
+      <p>
+        Castor’s CDR compared drag estimates from OpenRocket, CFD and two RASAero cases. The four sets
+        put the median apogee between roughly 611 and 682 m under otherwise matching assumptions
+        (Img. 9). That spread was larger than Castor’s planned altitude tolerance, which made drag an
+        important quantity to check against the field data. The landing models had a different pattern.
+        Surface wind strongly influenced how far the vehicles were expected to drift under parachute [2][4].
+      </p>
+
+      <h3>Aerodynamics &amp; Wind-Tunnel Testing</h3>
+      <p>
+        Pollux’s PDR used computational fluid dynamics to visualize the flow around the nose, fins,
+        and wake (Img. 7). The CDRs also examined airflow around the wind-tunnel support itself.
+        Castor’s setup and Pollux’s fixture simulation show why that mattered. The support creates
+        a local disturbance close to the body (Img. 11, Img. 12). Pollux’s tunnel observations also
+        brought attention to the rigidity of the nose and aft joints. The reviews used these tests
+        to check the models and identify changes in how the parts fit together [2][4].
+      </p>
+
+      <h3>Structures &amp; Manufacturing</h3>
+      <p>
+        Castor’s two fiberglass sections were laminated over aluminum tooling, cured in the extraction
+        booth, and checked after demolding. Mylar helped produce a smooth surface. In the workshop,
+        several printed transition samples let the team check the fit against the actual tubes
+        before integration (Img. 13, Img. 14) [2].
+      </p>
+      <p>
+        Pollux’s team worked with carbon fiber for both the airframe and fins. They compared the surface
+        of a mirror-finish trial sample with the finish achieved on the tube (Img. 15). The CDR also
+        documents trials to improve the cut edge of a composite tube and inspection of its inner and
+        outer surfaces [4]. The photographs in the gallery show how much of the finished rockets’
+        appearance came from work done before painting and decals.
+      </p>
+
+      <h3>Recovery System</h3>
+      <p>
+        Both teams compared parachute geometries and used circular canopies, which were easier to pack
+        within the available volume. The reviews record deployment and fit checks as well as the
+        predicted effect of wind on recovery distance (Img. 16). Ground tests helped confirm how the
+        packed system released and opened. The parachute models estimated descent and drift ahead of
+        the competition [2][4].
+      </p>
+
+      <h3>CanSat &amp; Avionics</h3>
+      <p>
+        Castor used its CanSat to transmit live telemetry and onboard video. Its review documented
+        bench checks of the sensor interface and video reception, alongside finite-element and
+        vibration-mode analyses of the CanSat structure (Img. 17) [2].
+      </p>
+      <p>
+        Pollux’s PDR proposed a student-developed angular-acceleration sensor to characterize roll.
+        By CDR it also had a reaction-wheel prototype, which transfers angular momentum to the
+        payload as the wheel speeds up or slows down. In its one-axis bench test, the prototype
+        turned approximately 90° in four seconds (Img. 18). The competition results report an
+        active roll-control test on Pollux without quantifying its performance in flight [3][4][5].
+      </p>
+
+      <h2 id="results">Results</h2>
+      <p>
+        Castor reached a measured apogee of <strong>572.7 m</strong> and placed <strong>second
+        in the CanSat category</strong>. The team reported live telemetry and video from Castor,
+        and recovered <strong>both vehicles undamaged</strong>. The competition photos follow the teams
+        from the judging tables to the field, with a liftoff frame from the results presentation
+        (Img. 3) [5].
+      </p>
+      <p>
+        After the 2025 loss, bringing both rockets home gave the teams something they could inspect
+        and learn from. The design reviews record what SpaceTech expected going into the weekend.
+        The flight results and the returned airframes gave the next team a way to check those
+        expectations.
+      </p>
+
+      <h2 id="references">References</h2>
+      <ol id="project-references" class="ref-list"></ol>
+      <p>Competition and campus photography from the SpaceTech campaign archive.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-text">Luis Alejandro Rodríguez Arenas</span>
+    </div>
+  </footer>
+</div>
+<script src="https://luisarodrigueza.com/projects/project.js"></script>
+</body>
+</html>
